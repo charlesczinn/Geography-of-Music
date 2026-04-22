@@ -67,4 +67,4 @@ Sections 2.1–2.3 (corpus processing) are computationally intensive and may tak
 
 ## Authors
 
-Master's students, Department of Geography, University of Utah
+Charles Zinn & Gus Stephens, Department of Geography, University of Utah
