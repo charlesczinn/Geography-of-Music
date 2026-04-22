@@ -1,0 +1,45 @@
+# ── Licensed lyric corpus (not distributable) ────────────────────────────────
+data/txt/
+
+# ── Census shapefiles (large binary files) ───────────────────────────────────
+data/shp/
+
+# ── SimpleMaps cities database (check licence before committing) ─────────────
+data/simplemaps_uscities_basicv1.93/
+
+# ── API-generated intermediate files ─────────────────────────────────────────
+data/place_mentions_with_artist_tags_and_coords.xlsx
+data/place_mentions_long.csv
+data/place_mentions_long.xlsx
+data/unique_artists.csv
+data/unique_artists.xlsx
+data/unique_place_geocodes.xlsx
+data/unique_place_geocodes_fixed.xlsx
+data/place_mentions_joined.xlsx
+data/lastfm_artists_with_tags.csv
+data/lastfm_artists_with_tags.xlsx
+
+# ── Generated outputs ─────────────────────────────────────────────────────────
+outputs/
+
+# ── Environment and secrets ───────────────────────────────────────────────────
+.env
+*.env
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db

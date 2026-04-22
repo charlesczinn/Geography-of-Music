@@ -1,0 +1,11 @@
+numpy
+pandas
+geopandas
+matplotlib
+contextily
+statsmodels
+scikit-learn
+scipy
+openpyxl
+requests
+gdown
